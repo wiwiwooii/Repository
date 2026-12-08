@@ -2,3 +2,7 @@
 ## Project Design
 
 The project includes a simple and user-friendly design.
+
+## Project Content
+
+The project contains useful information and materials.
